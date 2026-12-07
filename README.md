@@ -52,6 +52,7 @@ This Repository contains all my work & projects related to Generative AI.
 - social media post maker
 
 #### Course 
+
 - Prompt Engineering
 - LLM concept
 
